@@ -14,3 +14,4 @@ From George 2026-09-20:
 From Magnus 2026-09-20:
 
 - In transcript text, it seems to be the block of text 2x 
+- I have two entries for the 19th of September but there is still a third one that says summary not written yet. I think this might have been a failed recording. There should be a way to delete tangents.
