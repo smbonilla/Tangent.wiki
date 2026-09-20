@@ -1,0 +1,1 @@
+- The apple TTS doesn't work perfectly for me, there are quite a few errors. I might be worth running the transcript through the model first, with a prompt that is just about correcting errors, not changing semantics.
